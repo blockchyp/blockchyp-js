@@ -118,9 +118,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.charge({
@@ -189,9 +189,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.preauth({
@@ -233,9 +233,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.capture({
@@ -318,9 +318,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.refund({
@@ -364,9 +364,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.void({
@@ -418,9 +418,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.cardMetadata({
@@ -473,9 +473,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.reverse({
@@ -556,9 +556,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.giftActivate({
@@ -617,9 +617,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.balance({
@@ -659,9 +659,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.closeBatch({
@@ -786,9 +786,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.sendPaymentLink({
@@ -845,9 +845,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.resendPaymentLink({
@@ -879,9 +879,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.cancelPaymentLink({
@@ -923,9 +923,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.paymentLinkStatus({
@@ -962,9 +962,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.transactionStatus({
@@ -1000,9 +1000,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.cashDiscount({
@@ -1056,9 +1056,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.batchHistory({
@@ -1097,9 +1097,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.batchDetails({
@@ -1175,9 +1175,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.transactionHistory({
@@ -1212,9 +1212,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.listQueuedTransactions({
@@ -1248,9 +1248,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.deleteQueuedTransaction({
@@ -1302,9 +1302,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.ping({
@@ -1341,9 +1341,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.locate({
@@ -1377,9 +1377,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.clear({
@@ -1444,9 +1444,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.terminalStatus({
@@ -1495,9 +1495,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.captureSignature({
@@ -1553,9 +1553,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.newTransactionDisplay({
@@ -1633,9 +1633,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.updateTransactionDisplay({
@@ -1689,9 +1689,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.message({
@@ -1736,9 +1736,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.booleanPrompt({
@@ -1794,9 +1794,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.textPrompt({
@@ -1836,9 +1836,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.terminals({
@@ -1872,9 +1872,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.deactivateTerminal({
@@ -1916,9 +1916,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.activateTerminal({
@@ -1951,9 +1951,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.reboot({
@@ -2043,9 +2043,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.termsAndConditions({
@@ -2097,9 +2097,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.tcTemplates({
@@ -2130,9 +2130,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.tcTemplate({
@@ -2172,9 +2172,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.tcUpdateTemplate({
@@ -2212,9 +2212,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.tcDeleteTemplate({
@@ -2256,9 +2256,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.tcLog({
@@ -2293,9 +2293,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.tcEntry({
@@ -2353,9 +2353,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.enroll({
@@ -2394,9 +2394,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.tokenMetadata({
@@ -2429,9 +2429,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.linkToken({
@@ -2467,9 +2467,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.unlinkToken({
@@ -2502,9 +2502,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.updateToken({
@@ -2539,9 +2539,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.deleteToken({
@@ -2609,9 +2609,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.updateCustomer({
@@ -2654,9 +2654,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.customer({
@@ -2691,9 +2691,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.customerSearch({
@@ -2725,9 +2725,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.deleteCustomer({
@@ -2775,9 +2775,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.surveyQuestions({
@@ -2808,9 +2808,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.surveyQuestion({
@@ -2851,9 +2851,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.updateSurveyQuestion({
@@ -2889,9 +2889,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.deleteSurveyQuestion({
@@ -2935,9 +2935,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.surveyResults({
@@ -3009,9 +3009,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.media({
@@ -3073,9 +3073,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 var fs = require('fs');
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 let content = fs.readFileSync('aviato.png');
@@ -3117,9 +3117,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.uploadStatus({
@@ -3153,9 +3153,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.mediaAsset({
@@ -3188,9 +3188,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.deleteMediaAsset({
@@ -3224,9 +3224,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.slideShows({
@@ -3260,9 +3260,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.slideShow({
@@ -3301,9 +3301,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.updateSlideShow({
@@ -3341,9 +3341,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.deleteSlideShow({
@@ -3384,9 +3384,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.terminalBranding({
@@ -3480,9 +3480,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.updateBrandingAsset({
@@ -3526,9 +3526,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.deleteBrandingAsset({
@@ -3637,9 +3637,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.merchantProfile({
@@ -3676,9 +3676,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.getMerchants({
@@ -3773,9 +3773,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.updateMerchant({
@@ -3816,9 +3816,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.merchantUsers({
@@ -3857,9 +3857,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.inviteMerchantUser({
@@ -3895,9 +3895,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.addGatewayMerchant({
@@ -3935,9 +3935,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.addTestMerchant({
@@ -3970,9 +3970,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.deleteTestMerchant({
@@ -4040,9 +4040,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.pricingPolicy({
@@ -4078,9 +4078,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.partnerStatements({
@@ -4115,9 +4115,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.partnerStatementDetail({
@@ -4153,9 +4153,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.merchantInvoices({
@@ -4192,9 +4192,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.merchantInvoiceDetail({
@@ -4227,9 +4227,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.partnerCommissionBreakdown({
@@ -4268,9 +4268,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.merchantCredentialGeneration({
@@ -4315,9 +4315,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.submitApplication({
@@ -4345,9 +4345,9 @@ shown in the example below.
 {
  "gatewayHost": "https://api.blockchyp.com",
  "testGatewayHost": "https://test.blockchyp.com",
- "apiKey": "PZZNEFK7HFULCB3HTLA7HRQDJU",
- "bearerToken": "QUJCHIKNXOMSPGQ4QLT2UJX5DI",
- "signingKey": "f88a72d8bc0965f193abc7006bbffa240663c10e4d1dc3ba2f81e0ca10d359f5"
+ "apiKey": "YOUR_API_KEY",
+ "bearerToken": "YOUR_BEARER_TOKEN",
+ "signingKey": "YOUR_SIGNING_KEY"
 }
 ```
 

@@ -2,9 +2,9 @@ let BlockChyp = require('@blockchyp/blockchyp-js');
 
 
 let client = BlockChyp.newClient({
-  apiKey: 'ZDSMMZLGRPBPRTJUBTAFBYZ33Q',
-  bearerToken: 'ZLBW5NR4U5PKD5PNP3ZP3OZS5U',
-  signingKey: '9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947'
+  apiKey: 'YOUR_API_KEY',
+  bearerToken: 'YOUR_BEARER_TOKEN',
+  signingKey: 'YOUR_SIGNING_KEY'
 });
 
 client.ping({
